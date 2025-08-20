@@ -1,0 +1,13 @@
+7 ^ 6
+Feature Hashing technique => bitwise XOR to merge the hashes.
+
+permissions = 6  # 110
+admin_mask = 4   # 100
+new_permissions = permissions ^ admin_mask
+# 110 ^ 100 = 010 (2)
+# The admin flag is now toggled off.
+
+Flag tags com eficiencia= usa bitwise XOR para administrar com máscara e pouca computação.
+
+
+próxima pagina: 15
